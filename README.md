@@ -2,9 +2,6 @@
 
 An Afrocentric construction marketplace web application built with React and TypeScript. This project converts a provided HTML prototype into a fully functional React application with multiple pages and features.
 
-## 🚀 Live Demo
-
-[View Live Demo](https://your-vercel-app.vercel.app) 
 
 ## 📋 Table of Contents
 
@@ -208,22 +205,6 @@ construction-marketplace/
 - VS Code
 - Git for version control
 - Chrome DevTools
-
-
-
-## 🚢 Deployment
-
-
-1. **Build the project**
-   ```bash
-   npm run build
-   ```
-
-2. **Deploy to Vercel**
-   ```bash
-   npm install -g vercel
-   vercel
-   
 
 
 ## 📄 License
