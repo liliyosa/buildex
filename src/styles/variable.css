@@ -1,0 +1,9 @@
+:root {
+  --black: #0d0c0a;
+  --cream: #f0ebe0;
+  --rust: #c84b23;
+  --steel: #4a5568;
+  --yellow: #f5c842;
+  --white: #fafaf7;
+  --border: 2px solid var(--black);
+}
